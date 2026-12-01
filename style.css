@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #11101c;
+    color: #f5f3ff;
+    line-height: 1.6;
+}
+
+/* Верхня частина */
+
+header {
+    background: linear-gradient(135deg, #211638, #512b81);
+    padding: 65px 20px;
+    text-align: center;
+    border-bottom: 1px solid #68439a;
+}
+
+.logo {
+    display: inline-block;
+    color: #c9a7ff;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #d5c5ed;
+}
+
+/* Основний блок */
+
+main {
+    max-width: 1000px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    color: #c9a7ff;
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+/* Про проєкт */
+
+.about {
+    background: #1c192b;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #37304c;
+}
+
+.tag {
+    color: #c9a7ff;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about h2 {
+    margin-top: 10px;
+}
+
+/* Картки */
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 200px;
+    background: #1c192b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #37304c;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #a879ed;
+    box-shadow: 0 8px 25px rgba(151, 92, 230, 0.15);
+}
+
+.card-icon {
+    color: #b98af7;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #d0afff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #b9b3c9;
+}
+
+/* Кнопка */
+
+.interaction {
+    background: #1c192b;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #37304c;
+}
+
+.interaction p {
+    color: #c1bacf;
+    margin-bottom: 18px;
+}
+
+button {
+    background: linear-gradient(135deg, #9056db, #6635ad);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #aa78ed, #8652cf);
+    transform: scale(1.04);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Результат JavaScript */
+
+#result {
+    margin-top: 20px;
+    color: #c9a7ff;
+    font-weight: bold;
+}
+
+/* Нижня частина */
+
+footer {
+    background: #1c192b;
+    border-top: 1px solid #37304c;
+    text-align: center;
+    padding: 25px;
+    color: #a9a0ba;
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
